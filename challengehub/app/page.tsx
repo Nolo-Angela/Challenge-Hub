@@ -16,7 +16,7 @@ export default function App() {
 
         <main className="flex-1">
           {activeTab === "feed" && <Feed />}
-          {activeTeb === "leaderboard" && <Leaderboard />}
+          {activeTab === "leaderboard" && <Leaderboard />}
           {activeTab === "profile" && <Profile />}
         </main>
       </div>
